@@ -20,7 +20,7 @@ PawSight is a computer vision research prototype for canine eye disease classifi
 8. Evaluate 20 episodes per K and visualize the fine-tuned classifier with Grad-CAM.
 
 ### Dataset
-[Kaggle Dog Eye Disease Dataset](https://www.kaggle.com/datasets/adibkhan03/dog-eye-disease-dataset)
+[Dog Eye Problems Detection — Roboflow Universe](https://universe.roboflow.com/jonathan-chandra/dog-eye-problems-detection)
 
 The saved notebook reports 1,857 unique training groups and 264 unique test groups, with zero filename-derived group overlap. Training groups per class: 486 conjunctivitis, 488 entropion, 504 eyelid lump, 379 healthy. Dataset files are not redistributed here.
 
@@ -64,3 +64,7 @@ Evaluate strict K-shot training, frozen-backbone baselines, independent validati
 
 ### Reproducibility
 Results above are transcribed from saved notebook outputs; no independent rerun is claimed. The original notebook is the intended experimental source.
+
+
+### Original dataset attribution
+Jonathan Chandra, *Dog Eye Problems Detection Dataset*, Roboflow Universe, July 2024, CC BY 4.0. The notebook uses a Kaggle-hosted copy; the original source is [Roboflow Universe](https://universe.roboflow.com/jonathan-chandra/dog-eye-problems-detection).
