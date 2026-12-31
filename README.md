@@ -49,7 +49,7 @@ At 50 shots, the pooled classification report gives macro precision 92.47%, macr
 | Healthy | 83.84% | 95.80% | 89.42% |
 
 ### Running the experiment
-Use Python with PyTorch, torchvision, NumPy, pandas, Pillow, scikit-learn, matplotlib and Jupyter. A CUDA GPU is recommended. Attach the dataset in Kaggle or adjust the DATASET path to a local dataset containing train/images, train/labels, test/images and test/labels. ImageNet weights must be available. Run the notebook cells sequentially once the notebook is present.
+Use Python with PyTorch, torchvision, NumPy, pandas, Pillow, scikit-learn, matplotlib and Jupyter. A CUDA GPU is recommended. Attach the dataset in Kaggle or adjust the DATASET path to a local dataset containing train/images, train/labels, test/images and test/labels. ImageNet weights must be available. Open [the original experiment notebook](notebooks/pawsight_experiment.ipynb) and run its cells sequentially. The notebook includes the saved Kaggle run outputs and figures.
 
 ### Limitations
 - The feature extractor is supervised on the full training pool before K-shot sampling. This is K-shot prototype classification, not strict end-to-end few-shot training.
@@ -63,7 +63,7 @@ Use Python with PyTorch, torchvision, NumPy, pandas, Pillow, scikit-learn, matpl
 Evaluate strict K-shot training, frozen-backbone baselines, independent validation, automatic eye localization, patient-level splits, and improved entropion recall.
 
 ### Reproducibility
-Results above are transcribed from saved notebook outputs; no independent rerun is claimed. The original notebook is the intended experimental source.
+Results above are transcribed from saved notebook outputs; no independent rerun is claimed. The [original experiment notebook](notebooks/pawsight_experiment.ipynb) is included with its saved outputs. All nine K-shot accuracy and standard-deviation pairs match [the results CSV](results/few_shot_results.csv). Python syntax was checked for all code cells; this does not constitute a fresh training or evaluation run.
 
 
 ### Original dataset attribution
